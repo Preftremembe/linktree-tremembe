@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prefeitura de Tremembé — Links Oficiais</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <header class="profile-header">
+      <div class="emblem">
+        <img src="https://ugc.production.linktr.ee/2Mx6r1mRE27XJgeQtHcE_image?io=true&size=avatar-v3_0"
+          alt="Brasão da Prefeitura de Tremembé" class="avatar-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+        <svg class="avatar-fallback" style="display:none" viewBox="0 0 48 48" fill="none"
+          xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 5L6 13V17H42V13L24 5Z" fill="#4b8c47" />
+          <rect x="10" y="20" width="5" height="16" rx="1.5" fill="#4b8c47" />
+          <rect x="21.5" y="20" width="5" height="16" rx="1.5" fill="#383838" />
+          <rect x="33" y="20" width="5" height="16" rx="1.5" fill="#4b8c47" />
+          <rect x="6" y="38" width="36" height="4" rx="2" fill="#4b8c47" />
+        </svg>
+      </div>
+      <h1>Prefeitura de Tremembé</h1>
+      <p class="subtitle">É TEMPO DE CELEBRAR É TEMPO DE TREMEMBÉ</p>
+      <div class="social-row" aria-label="Canais principais">
+        <a href="https://instagram.com/prefeituradetremembe" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/prefeituradetremembe" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="https://www.tremembe.sp.gov.br/" target="_blank" rel="noopener noreferrer" class="social-pill"
+          aria-label="Site oficial" title="Site Oficial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18" />
+          </svg>
+        </a>
+        <button type="button" class="social-pill" data-open-phones aria-label="Telefones Úteis" title="Telefones Úteis">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path
+              d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013.1 4.2 2 2 0 015.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.6a2 2 0 01-.5 2.1L9 9.7a16 16 0 005.3 5.3l1.3-1.3a2 2 0 012.1-.5c.8.3 1.7.6 2.6.7a2 2 0 011.7 2z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="search-section" aria-label="Pesquisar">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20L16.65 16.65" stroke-linecap="round" />
+        </svg>
+        <input type="search" id="searchInput" placeholder="Pesquisar serviço ou assunto..." autocomplete="off"
+          aria-label="Pesquisar serviço ou assunto" />
+        <button type="button" id="clearSearch" class="clear-btn" aria-label="Limpar busca" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6L18 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="searchStatus" class="search-status" aria-live="polite"></p>
+    </section>
+
+    <section id="featuredSection" class="featured-single" data-featured-block aria-label="Destaque Turismo">
+      <button type="button" class="featured-card featured-turismo featured-row" data-open-turismo>
+        <span class="featured-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M14.5 9.5L11 11l-1.5 3.5L13 13l1.5-3.5z" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="featured-text">
+          <span class="featured-title">Turismo</span>
+          <span class="featured-desc">Atrativos, rotas e museu</span>
+        </span>
+        <span class="featured-tag">Guia</span>
+      </button>
+    </section>
+
+    <div id="linksContainer" class="links-wrapper">
+      <section class="topic-group" data-group="servicos">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Serviços ao Cidadão
+            </span>
+            <span class="group-meta">
+              <span class="group-count">13</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://tremembemun.presconinformatica.com.br/" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="servicos"
+            data-keywords="iptu isti taxas segunda via boleto imposto tributos">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="3" width="16" height="18" rx="2" />
+                <path d="M8 8h8M8 12h8M8 16h5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">IPTU e Taxas</span>
+              <span class="card-desc">2ª via e tributos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://tremembe.sigiss.com.br/tremembe/index.php" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="servicos" data-keywords="emissao nota fiscal nfs-e sigiss iss empresa">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z" stroke-linejoin="round" />
+                <path d="M9 8h6M9 12h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Nota Fiscal Eletrônica</span>
+              <span class="card-desc">Emissão de NFS-e</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://gpmodtremembe.citynex.com.br/GPMODTRB/f?p=207:1" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="servicos"
+            data-keywords="consulta protocolo online processo requerimento andamento">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" />
+                <rect x="9" y="3" width="6" height="4" rx="1" />
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Protocolo Online</span>
+              <span class="card-desc">Acompanhar processos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/ouvidoria" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="servicos"
+            data-keywords="ouvidoria reclamacao sugestao denuncia elogio atendimento">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12a8 8 0 01-8 8H7l-4 3v-6a8 8 0 1118-5z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Ouvidoria</span>
+              <span class="card-desc">Solicitações, dúvidas e elogios</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://linktr.ee/dividaativa" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos" data-keywords="call center divida ativa negociacao parcelamento debito">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013.1 4.2 2 2 0 015.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.6a2 2 0 01-.5 2.1L9 9.7a16 16 0 005.3 5.3l1.3-1.3a2 2 0 012.1-.5c.8.3 1.7.6 2.6.7a2 2 0 011.7 2z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Dívida Ativa</span>
+              <span class="card-desc">Call center e negociação</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://tremembe.consultacidadao.com.br" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos" data-keywords="semob mobilidade transito multas transporte cidadao">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="6" width="16" height="11" rx="2" />
+                <path d="M7 17v2M17 17v2M4 12h16" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">SEMOB</span>
+              <span class="card-desc">Mobilidade e trânsito</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://linktr.ee/cursostrememb" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos"
+            data-keywords="cursos abertos secretaria desenvolvimento economico capacitacao emprego educacao">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-5 9 5-9 5-9-5z" stroke-linejoin="round" />
+                <path d="M7 11.5v5.5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Cursos Abertos</span>
+              <span class="card-desc">Sec. de Desenvolvimento Econômico</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/pet/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos" data-keywords="adote adocao caes cachorros pet animais bem estar animal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="7" cy="8.5" r="1.5" />
+                <circle cx="11" cy="6" r="1.5" />
+                <circle cx="15" cy="6" r="1.5" />
+                <circle cx="18" cy="9" r="1.5" />
+                <path
+                  d="M12 11c-2.8 0-5 2.1-5 4.6 0 1.8 1.5 2.9 3.1 2.9.9 0 1.4-.3 1.9-.3s1 .3 1.9.3c1.6 0 3.1-1.1 3.1-2.9 0-2.5-2.2-4.6-5-4.6z"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">ADOTE!</span>
+              <span class="card-desc">Adoção de Cães em Tremembé</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://tremembe.eouve.com.br/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos" data-keywords="esic e-sic acesso informacao transparencia pedido">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 10v6M12 7h.01" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">e-SIC</span>
+              <span class="card-desc">Acesso à informação</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <button type="button" class="link-card link-card-btn" data-open-phones data-category="servicos"
+            data-keywords="telefones fale conosco contato atendimento ramais pabx">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 013.1 4.2 2 2 0 015.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.6a2 2 0 01-.5 2.1L9 9.7a16 16 0 005.3 5.3l1.3-1.3a2 2 0 012.1-.5c.8.3 1.7.6 2.6.7a2 2 0 011.7 2z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Telefones Úteis</span>
+              <span class="card-desc">Lista conectada ao site oficial</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <a href="https://www.tremembe.sp.gov.br/a-cidade/unidades" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="servicos"
+            data-keywords="unidades municipais enderecos ubs saude escolas secretarias">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1112 0c0 4.7-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Unidades Municipais</span>
+              <span class="card-desc">Endereços e setores</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/cidadao/defesa-civil" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="servicos"
+            data-keywords="defesa civil emergencia chuva ocorrencia seguranca">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l8 4v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V7l8-4z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Defesa Civil</span>
+              <span class="card-desc">Orientações e atendimento</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://social.tremembe.sp.gov.br/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="servicos" data-keywords="fundo social solidariedade doacoes assistencia campanhas">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M12 20s-7-4.4-9-8.5C1.4 8.3 3.6 5 6.8 5c1.8 0 3.4 1 4.2 2.4C11.8 6 13.4 5 15.2 5c3.2 0 5.4 3.3 3.8 6.5-2 4.1-7 8.5-7 8.5z"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Fundo Social</span>
+              <span class="card-desc">Ações e solidariedade</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="topic-group" data-group="transparencia">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Transparência e Concursos
+            </span>
+            <span class="group-meta">
+              <span class="group-count">8</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://www.tremembe.sp.gov.br/portal-da-transparencia" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="transparencia"
+            data-keywords="portal transparencia receitas despesas contratos gastos">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19h16M7 16V9M12 16V5M17 16v-4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Portal da Transparência</span>
+              <span class="card-desc">Contas públicas e contratos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.imprensaoficialmunicipal.com.br/tremembe" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="transparencia"
+            data-keywords="dioe diario oficial eletronico leis decretos portarias publicacoes">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 4h11a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                <path d="M8 9h7M8 13h7M8 17h4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Diário Oficial (DIOE)</span>
+              <span class="card-desc">Leis, decretos e atos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/licitacao"
+            target="_blank" rel="noopener noreferrer" class="link-card" data-category="transparencia"
+            data-keywords="licitacoes andamento editais anexos compras pregao">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                <path d="M14 2v6h6M9 13h6M9 17h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Licitações em Andamento</span>
+              <span class="card-desc">Editais e processos licitatórios</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.vunesp.com.br/PMTR2501" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="transparencia" data-keywords="concurso publico 1/2026 vunesp inscricoes edital vagas">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="7" width="16" height="13" rx="2" />
+                <path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Concurso Público 1/2026</span>
+              <span class="card-desc">Inscrições e editais (VUNESP)</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/cidadao/concursos-publicos" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="transparencia"
+            data-keywords="concurso publico editais convocacoes resultados">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="7" width="16" height="13" rx="2" />
+                <path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M9 13h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Concursos Públicos</span>
+              <span class="card-desc">Convocações e resultados</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/cidadao/processo-seletivo" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="transparencia" data-keywords="processo seletivo vagas edital inscricao">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="7" width="16" height="13" rx="2" />
+                <path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M9 13h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Processo Seletivo</span>
+              <span class="card-desc">Editais e inscrições</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/legislacao" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="transparencia"
+            data-keywords="legislacao leis decretos lei organica municipio">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 4h11a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                <path d="M8 9h7M8 13h7M8 17h4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Legislação Municipal</span>
+              <span class="card-desc">Leis e decretos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.leg.br/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="transparencia" data-keywords="camara municipal vereadores legislativo sessoes">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3L4 8v2h16V8l-8-5zM6 12v6M10 12v6M14 12v6M18 12v6M4 20h16" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Câmara Municipal</span>
+              <span class="card-desc">Portal do Legislativo</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="topic-group" data-group="empresas">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Empresas
+            </span>
+            <span class="group-meta">
+              <span class="group-count">3</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://vreredesim.sp.gov.br/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="empresas" data-keywords="via rapida empresa abertura cnpj alvara licenciamento vre">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Via Rápida Empresa</span>
+              <span class="card-desc">Abertura e licenciamento</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/empresa/declaracao-habite-se" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="empresas"
+            data-keywords="declaracao habite-se obra construcao certidao empresa">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 10l9-7 9 7v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z" stroke-linejoin="round" />
+                <path d="M9 21v-7h6v7" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Declaração Habite-se</span>
+              <span class="card-desc">Solicitação e consulta</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://tremembe.sigvaf.com.br/hotsite" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="empresas" data-keywords="dipam sigvaf declaracao empresa fiscal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                <path d="M14 2v6h6M9 13h6M9 17h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">DIPAM</span>
+              <span class="card-desc">Sistema de declaração</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="topic-group" data-group="cultura">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Cultura e Esporte
+            </span>
+            <span class="group-meta">
+              <span class="group-count">2</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://ecrie.com.br/sistema/conteudos/arquivo/a_246_0_1_07012026161728.pdf" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="cultura"
+            data-keywords="aulas secretaria esportes lazer horarios modalidades pdf">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Aulas de Esporte e Lazer</span>
+              <span class="card-desc">Modalidades e horários (PDF)</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <button type="button" class="link-card link-card-btn" data-open-turismo data-category="cultura"
+            data-keywords="turismo atrativos pontos turisticos cicloturismo museu plano diretor pesquisa">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M14.5 9.5L11 11l-1.5 3.5L13 13l1.5-3.5z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Guia de Turismo</span>
+              <span class="card-desc">Atrativos, rotas, museu e pesquisas</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="topic-group" data-group="canais">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Canais Oficiais
+            </span>
+            <span class="group-meta">
+              <span class="group-count">4</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://www.tremembe.sp.gov.br/" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="canais" data-keywords="site oficial tremembe sp gov br noticias portal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Site Oficial</span>
+              <span class="card-desc">tremembe.sp.gov.br</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://instagram.com/prefeituradetremembe" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="canais" data-keywords="instagram rede social prefeituratremembe">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Instagram</span>
+              <span class="card-desc">@prefeituradetremembe</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.facebook.com/prefeituradetremembe" target="_blank" rel="noopener noreferrer"
+            class="link-card" data-category="canais" data-keywords="facebook rede social prefeituratremembe">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Facebook</span>
+              <span class="card-desc">Prefeitura de Tremembé</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/noticias" target="_blank" rel="noopener noreferrer" class="link-card"
+            data-category="canais" data-keywords="ultimas noticias comunicados prefeitura avisos">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 5h12v14H4zM16 9h4v10h-4M7 9h6M7 13h6M7 17h4" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Últimas Notícias</span>
+              <span class="card-desc">Comunicados da Prefeitura</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="topic-group" data-group="institucional">
+        <h2 class="group-heading">
+          <button type="button" class="group-toggle" aria-expanded="false">
+            <span class="group-label">
+              <span class="group-dot" aria-hidden="true"></span>
+              Servidor e Conselhos
+            </span>
+            <span class="group-meta">
+              <span class="group-count">6</span>
+              <svg class="group-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </h2>
+        <div class="cards-list">
+          <a href="https://www.tremembe.sp.gov.br/servidor/recursos-humanos" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="holerite informe rendimentos servidores publicos municipais funcionario recursos humanos rh">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M5 20a7 7 0 0114 0" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Recursos Humanos / Servidor</span>
+              <span class="card-desc">Portal e serviços ao servidor</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://www.tremembe.sp.gov.br/cidadao/conselhos-municipais" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="conselhos municipais participacao social atas documentos">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2" stroke-linecap="round" />
+                <circle cx="10" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Conselhos Municipais</span>
+              <span class="card-desc">Página oficial de conselhos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://drive.google.com/drive/folders/1hIKT7FkbBbxjih-_QatDKdvW79-DID7J?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="pme plano municipal educacao documentos conselho">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Plano Municipal de Educação (PME)</span>
+              <span class="card-desc">Metas e documentos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://drive.google.com/drive/folders/17MgXV9gG-fcR_uecIm0MVK5sBvFVMX71?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="cme conselho municipal educacao atas documentos">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Conselho de Educação (CME)</span>
+              <span class="card-desc">Atas e resoluções</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://drive.google.com/drive/folders/1QVtsdx2EfdvkZCfRrRvoaa8fk5ho-ToY?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="cae conselho municipal alimentacao escolar merenda">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">Alimentação Escolar (CAE)</span>
+              <span class="card-desc">Documentos do conselho</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="https://drive.google.com/drive/folders/1PM8EUSkFD2--faed8djThZSKoMH8dZzF?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="link-card" data-category="institucional"
+            data-keywords="cacs fundeb conselho acompanhamento controle social valorizacao profissionais educacao">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+              </svg>
+            </div>
+            <div class="card-content">
+              <span class="card-title">CACS FUNDEB</span>
+              <span class="card-desc">Controle social e documentos</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <section id="featuredBottom" class="featured-single featured-bottom" data-featured-block aria-label="Destaque Adoção">
+      <a href="https://www.tremembe.sp.gov.br/pet/" target="_blank" rel="noopener noreferrer" class="featured-card featured-adote featured-row">
+        <span class="featured-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="7" cy="8.5" r="1.5" />
+            <circle cx="11" cy="6" r="1.5" />
+            <circle cx="15" cy="6" r="1.5" />
+            <circle cx="18" cy="9" r="1.5" />
+            <path d="M12 11c-2.8 0-5 2.1-5 4.6 0 1.8 1.5 2.9 3.1 2.9.9 0 1.4-.3 1.9-.3s1 .3 1.9.3c1.6 0 3.1-1.1 3.1-2.9 0-2.5-2.2-4.6-5-4.6z" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="featured-text">
+          <span class="featured-title">ADOTE!</span>
+          <span class="featured-desc">Adoção de cães em Tremembé</span>
+        </span>
+        <span class="featured-tag">Destaque</span>
+      </a>
+    </section>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <p class="empty-title">Nenhum resultado encontrado</p>
+      <p class="empty-desc">Tente buscar por <strong>IPTU</strong>, <strong>Concurso</strong> ou
+        <strong>Ouvidoria</strong>.
+      </p>
+      <button type="button" id="resetFilters" class="reset-btn">Limpar filtros</button>
+    </div>
+
+    <section id="phonesPanel" class="phones-panel" hidden aria-label="Telefones Úteis">
+      <div class="phones-topbar">
+        <button type="button" id="closePhonesBtn" class="phones-back-btn">← Voltar aos links</button>
+      </div>
+
+      <div class="phones-hero">
+        <div>
+          <h2 class="phones-title">Telefones e Ramais</h2>
+          <p id="phonesSyncStatus" class="phones-sync-status"></p>
+        </div>
+        <a id="phonesPabxLink" href="tel:+551236071000" class="phones-pabx-btn">PABX (12) 3607-1000</a>
+      </div>
+
+      <div class="search-box phones-search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20L16.65 16.65" stroke-linecap="round" />
+        </svg>
+        <input type="search" id="phonesSearchInput" placeholder="Buscar setor, secretaria, ramal ou telefone..."
+          autocomplete="off" aria-label="Buscar telefone ou setor" />
+      </div>
+
+      <div id="phonesList" class="phones-list"></div>
+
+      <div id="phonesFallbackBox" class="phones-fallback" hidden>
+        <p id="phonesFallbackMsg">Não foi possível carregar os ramais agora.</p>
+        <a href="https://www.tremembe.sp.gov.br/telefones" target="_blank" rel="noopener noreferrer"
+          class="reset-btn">Abrir no site oficial</a>
+      </div>
+    </section>
+
+    <section id="turismoPanel" class="phones-panel" hidden aria-label="Turismo em Tremembé">
+      <div class="phones-topbar">
+        <button type="button" id="closeTurismoBtn" class="phones-back-btn">← Voltar aos links</button>
+      </div>
+
+      <div class="phones-hero">
+        <div>
+          <h2 class="phones-title">Turismo em Tremembé</h2>
+          <p class="phones-sync-status">Estância Turística • Atrativos, rotas e cultura</p>
+        </div>
+        <a href="https://tremembe.sp.gov.br/turismo" target="_blank" rel="noopener noreferrer" class="phones-pabx-btn">Portal Oficial</a>
+      </div>
+
+      <div class="cards-list">
+        <a href="https://www.tremembe.sp.gov.br/turista/atrativos-turisticos" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 21s-6-5.3-6-10a6 6 0 1112 0c0 4.7-6 10-6 10z" />
+              <circle cx="12" cy="11" r="2.2" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Atrativos Turísticos</span>
+            <span class="card-desc">Pontos para visitar na cidade</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://www.tremembe.sp.gov.br/turista/pontos-turisticos" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M14.5 9.5L11 11l-1.5 3.5L13 13l1.5-3.5z" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Pontos Turísticos</span>
+            <span class="card-desc">Roteiro e locais históricos</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://www.tremembe.sp.gov.br/turista/rotas-de-cicloturismo" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="6.5" cy="16.5" r="3" />
+              <circle cx="17.5" cy="16.5" r="3" />
+              <path d="M6.5 16.5L10 9h4l3.5 7.5M10 9l-2 7.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Rotas de Cicloturismo</span>
+            <span class="card-desc">Percursos e mapas para bike</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://www.tremembe.sp.gov.br/turista/museu" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3L4 8v2h16V8l-8-5zM6 12v6M10 12v6M14 12v6M18 12v6M4 20h16" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Museu</span>
+            <span class="card-desc">Acervo e informações de visitação</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://tremembe.sp.gov.br/wp-content/uploads/2024/01/Plano-Diretor-de-Turismo-Revisional-2023.pdf" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6z" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Plano Diretor de Turismo</span>
+            <span class="card-desc">Documento revisional (PDF)</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScicGZRKgQgLrat7jO7PWydBJW5JCtWz7wGJG3R70HXuDzreg/viewform" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 11l3 3L22 4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Pesquisa de Turismo</span>
+            <span class="card-desc">Avalie o turismo local</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="https://forms.gle/b3GuZiXmcGbWZDqq7" target="_blank" rel="noopener noreferrer" class="link-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-title">Opinião sobre o Turismo</span>
+            <span class="card-desc">Como você vê o turismo na cidade?</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Prefeitura Municipal de Tremembé</p>
+    </footer>
+  </main>
+
+  <script src="phones-data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
